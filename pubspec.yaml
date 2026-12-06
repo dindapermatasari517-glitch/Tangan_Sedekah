@@ -1,0 +1,33 @@
+name: tangan_sedekah
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  uuid: ^4.3.3
+  url_launcher: ^6.2.5
+  cached_network_image: ^3.3.1
+  cupertino_icons: ^1.0.2
+  shared_preferences: ^2.0.0 # <<< BARIS INI TELAH DITAMBAHKAN
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Untuk menambahkan aset (gambar, dll.) ke aplikasi Anda, tambahkan bagian 'assets:' di sini.
+  # Pastikan INDENTASI DUA SPASI dari 'flutter:'.
+  assets: # <<< INI YANG SANGAT PENTING
+    # Deklarasikan folder tempat aset Anda berada.
+    # Pastikan INDENTASI DUA SPASI dari 'assets:'.
+    - assets/images/ # <<< INI YANG SANGAT PENTING. Path ini akan memuat SEMUA file di dalam assets/images/
